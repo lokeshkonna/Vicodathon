@@ -10,7 +10,7 @@
 
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "npx tsc && npx vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
