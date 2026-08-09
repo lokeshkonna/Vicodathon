@@ -2,10 +2,28 @@ import { Router, Request, Response } from 'express';
 import {
   getAllCandidates,
   getCandidateById,
-  analyzeCandidateProfile
+  analyzeCandidateProfile,
+  getDashboardDataForCandidate
 } from '../services/candidateService';
 
 const router = Router();
+
+// GET /api/candidate/dashboard
+router.get('/dashboard', (req: Request, res: Response) => {
+  try {
+    const candidateId = (req.query.candidateId as string) || (req.query.id as string);
+    const dashboardData = getDashboardDataForCandidate(candidateId);
+    return res.status(200).json({
+      success: true,
+      data: dashboardData
+    });
+  } catch (err: any) {
+    return res.status(500).json({
+      success: false,
+      error: { code: 'SERVER_ERROR', message: err.message }
+    });
+  }
+});
 
 router.get('/', (_req: Request, res: Response) => {
   try {

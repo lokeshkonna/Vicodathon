@@ -15992,5 +15992,313 @@
     "status": "active",
     "lastUserIntent": "TECHNICAL_ANSWER",
     "lastAIMessage": "You mentioned vector similarity. That is a core pillar of semantic retrieval. What trade-offs would you consider when choosing the number of documents (top-k) to retrieve for a query?"
+  },
+  "session-1786278558407-c6ysn": {
+    "sessionId": "session-1786278558407-c6ysn",
+    "interviewId": "int_session-1786278558407-c6ysn",
+    "candidateId": "cand_1786278537314_7qcs7",
+    "candidate": {
+      "member": {
+        "id": "cand_1786278537314_7qcs7",
+        "name": "prakash",
+        "jobRole": "AI&ML engineer",
+        "yearsExperience": 3,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 25,
+        "missionsCompleted": 23,
+        "missionsFirstTry": 11
+      }
+    },
+    "stage": "WAITING_FOR_ANSWER",
+    "priorityTopics": [
+      "Embeddings Explained",
+      "Vector Databases Overview",
+      "Prompt Engineering Fundamentals",
+      "Multi-Agent Orchestration",
+      "Model Context Protocol (MCP)",
+      "Docker & Kubernetes Deployment"
+    ],
+    "strengthTopics": [
+      "Local LLM & AI Coding Assistant Setup",
+      "Reading & Processing Structured Data",
+      "Vector Databases Overview",
+      "The Retrieval & Matching Engine",
+      "Prompt Engineering Fundamentals"
+    ],
+    "weakTopics": [],
+    "currentTopic": "Embeddings Explained",
+    "currentConcept": "RAG problem",
+    "coveredTopics": [
+      "Embeddings Explained"
+    ],
+    "testedConcepts": [
+      "RAG problem"
+    ],
+    "questionFingerprints": [
+      {
+        "topic": "Embeddings Explained",
+        "concept": "RAG problem",
+        "subConcept": "RAG definition",
+        "purpose": "Establish baseline understanding"
+      }
+    ],
+    "difficulty": "intermediate",
+    "questionsAsked": 1,
+    "questionCount": 1,
+    "history": [
+      {
+        "turnId": "q_1_1786278569723",
+        "topic": "Embeddings Explained",
+        "concept": "RAG problem",
+        "difficulty": "intermediate",
+        "prefix": "Great! Let's get started. 🚀 We'll begin with Retrieval-Augmented Generation (RAG).",
+        "question": "In your own words, what problem does RAG solve in modern AI systems?",
+        "questionMetadata": {
+          "questionId": "q_1_1786278569723",
+          "question": "In your own words, what problem does RAG solve in modern AI systems?",
+          "prefix": "Great! Let's get started. 🚀 We'll begin with Retrieval-Augmented Generation (RAG).",
+          "topic": "Embeddings Explained",
+          "concept": "RAG problem",
+          "subConcept": "RAG definition",
+          "difficulty": "intermediate",
+          "questionType": "conceptual",
+          "focusConcepts": [
+            "RAG definition",
+            "external knowledge retrieval"
+          ],
+          "purpose": "Establish baseline understanding of RAG concept",
+          "reason": "Initial technical question to establish baseline understanding"
+        },
+        "timestamp": "2026-08-09T12:29:29.723Z"
+      }
+    ],
+    "conversationHistory": [
+      {
+        "role": "assistant",
+        "content": "Hello prakash! 👋 Welcome to your adaptive AI technical interview. I'll ask questions based on your cohort learning journey. Whenever you're ready, let me know!",
+        "timestamp": "2026-08-09T12:29:18.414Z"
+      },
+      {
+        "role": "user",
+        "content": "hi",
+        "timestamp": "2026-08-09T12:29:29.720Z",
+        "intent": "GREETING"
+      },
+      {
+        "role": "assistant",
+        "content": "Great! Let's get started. 🚀\n\nWe'll begin with Retrieval-Augmented Generation (RAG).\n\nIn your own words, what problem does RAG solve in modern AI systems?",
+        "timestamp": "2026-08-09T12:29:29.723Z"
+      }
+    ],
+    "questions": [
+      {
+        "questionId": "q_1_1786278569723",
+        "question": "In your own words, what problem does RAG solve in modern AI systems?",
+        "prefix": "Great! Let's get started. 🚀 We'll begin with Retrieval-Augmented Generation (RAG).",
+        "topic": "Embeddings Explained",
+        "concept": "RAG problem",
+        "subConcept": "RAG definition",
+        "difficulty": "intermediate",
+        "questionType": "conceptual",
+        "focusConcepts": [
+          "RAG definition",
+          "external knowledge retrieval"
+        ],
+        "purpose": "Establish baseline understanding of RAG concept",
+        "reason": "Initial technical question to establish baseline understanding"
+      }
+    ],
+    "answers": [],
+    "evaluations": [],
+    "missingConcepts": [],
+    "strengths": [],
+    "weaknesses": [],
+    "interviewStartedAt": "2026-08-09T12:29:18.414Z",
+    "status": "active",
+    "lastUserIntent": "GREETING",
+    "lastAIMessage": "Great! Let's get started. 🚀\n\nWe'll begin with Retrieval-Augmented Generation (RAG).\n\nIn your own words, what problem does RAG solve in modern AI systems?"
   }
 }

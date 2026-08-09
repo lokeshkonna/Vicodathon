@@ -4010,5 +4010,209 @@
     },
     "createdAt": "2026-08-09T07:10:19.489Z",
     "updatedAt": "2026-08-09T07:10:19.489Z"
+  },
+  {
+    "id": "user_1786278537314_04zad",
+    "name": "prakash",
+    "email": "prakash@gmail.com",
+    "passwordHash": "$2a$10$CacWY53R0P7DCt5iOg0iw.uz9ACbiyW3HoytDLP3vnBeCV4W2Bs5y",
+    "candidateId": "cand_1786278537314_7qcs7",
+    "candidate": {
+      "member": {
+        "id": "cand_1786278537314_7qcs7",
+        "name": "prakash",
+        "jobRole": "AI&ML engineer",
+        "yearsExperience": 3,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 25,
+        "missionsCompleted": 23,
+        "missionsFirstTry": 11
+      }
+    },
+    "createdAt": "2026-08-09T12:28:57.471Z",
+    "updatedAt": "2026-08-09T12:28:57.471Z"
   }
 ]
