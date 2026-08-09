@@ -1,6 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
+
 import interviewRoutes from './routes/interviewRoutes';
 import candidateRoutes from './routes/candidateRoutes';
 import curriculumRoutes from './routes/curriculumRoutes';
@@ -9,7 +10,6 @@ import authRoutes from './routes/authRoutes';
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
 
 // Middlewares
 app.use(cors());
@@ -30,9 +30,21 @@ app.use('/api/curriculum', curriculumRoutes);
 
 // Health check
 app.get('/api/health', (_req, res) => {
-  res.status(200).json({ status: 'ok', service: 'AI Interviewer API' });
+  res.status(200).json({
+    status: 'ok',
+    service: 'AI Interviewer API'
+  });
 });
 
-app.listen(PORT, () => {
-  console.log(`🚀 AI Interviewer Backend running on http://localhost:${PORT}`);
-});
+// Only start a local HTTP server when running outside Vercel
+if (!process.env.VERCEL) {
+  const PORT = process.env.PORT || 5000;
+
+  app.listen(PORT, () => {
+    console.log(
+      `🚀 AI Interviewer Backend running on http://localhost:${PORT}`
+    );
+  });
+}
+
+export default app;
