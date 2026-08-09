@@ -3,6 +3,23 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const express_1 = require("express");
 const candidateService_1 = require("../services/candidateService");
 const router = (0, express_1.Router)();
+// GET /api/candidate/dashboard
+router.get('/dashboard', (req, res) => {
+    try {
+        const candidateId = req.query.candidateId || req.query.id;
+        const dashboardData = (0, candidateService_1.getDashboardDataForCandidate)(candidateId);
+        return res.status(200).json({
+            success: true,
+            data: dashboardData
+        });
+    }
+    catch (err) {
+        return res.status(500).json({
+            success: false,
+            error: { code: 'SERVER_ERROR', message: err.message }
+        });
+    }
+});
 router.get('/', (_req, res) => {
     try {
         const candidates = (0, candidateService_1.getAllCandidates)();
