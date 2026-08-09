@@ -1,0 +1,4014 @@
+[
+  {
+    "id": "CAND-001",
+    "email": "sarah.johnson@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-001",
+        "name": "Sarah Johnson",
+        "jobRole": "Senior Data Engineer",
+        "yearsExperience": 9,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 28,
+        "missionsCompleted": 30,
+        "missionsFirstTry": 20
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-002",
+    "email": "alex.turner@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-002",
+        "name": "Alex Turner",
+        "jobRole": "Backend Software Engineer",
+        "yearsExperience": 5,
+        "education": "B.Tech Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 13,
+          "title": "Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 18,
+          "title": "Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 22,
+        "missionsCompleted": 29,
+        "missionsFirstTry": 10
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-003",
+    "email": "emily.chen@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-003",
+        "name": "Emily Chen",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 6,
+        "education": "MS Artificial Intelligence",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "LangChain Agents",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 31,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 30
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-004",
+    "email": "david.miller@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-004",
+        "name": "David Miller",
+        "jobRole": "Business Analyst",
+        "yearsExperience": 8,
+        "education": "MBA",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 18,
+        "missionsCompleted": 28,
+        "missionsFirstTry": 6
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-005",
+    "email": "michael.brown@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-005",
+        "name": "Michael Brown",
+        "jobRole": "DevOps Engineer",
+        "yearsExperience": 10,
+        "education": "B.Tech Information Technology",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 18,
+          "title": "Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 30,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 22
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-006",
+    "email": "wendy.foster@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-006",
+        "name": "Wendy Foster",
+        "jobRole": "Marketing Manager",
+        "yearsExperience": 12,
+        "education": "BA Marketing",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 3
+        }
+      ],
+      "signals": {
+        "commitDays": 19,
+        "missionsCompleted": 24,
+        "missionsFirstTry": 2
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-007",
+    "email": "ethan.brooks@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-007",
+        "name": "Ethan Brooks",
+        "jobRole": "Computer Science Intern",
+        "yearsExperience": 0,
+        "education": "BS Computer Science (in progress)",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 26,
+        "missionsCompleted": 27,
+        "missionsFirstTry": 22
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-008",
+    "email": "harold.whitfield@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-008",
+        "name": "Harold Whitfield",
+        "jobRole": "Distinguished Engineer",
+        "yearsExperience": 28,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "skipped": true
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "skipped": true
+        },
+        {
+          "day": 21,
+          "title": "LangChain Agents",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 25,
+        "missionsCompleted": 27,
+        "missionsFirstTry": 15
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-009",
+    "email": "zara.ahmadi@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-009",
+        "name": "Zara Ahmadi",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 1,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "LangChain Agents",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 31,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 29
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-010",
+    "email": "gerald.combs@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-010",
+        "name": "Gerald Combs",
+        "jobRole": "IT Support Specialist",
+        "yearsExperience": 20,
+        "education": "AAS Information Technology",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": false,
+          "attempts": 4
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": false,
+          "attempts": 3
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": false,
+          "attempts": 3
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 3
+        }
+      ],
+      "signals": {
+        "commitDays": 22,
+        "missionsCompleted": 23,
+        "missionsFirstTry": 1
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-011",
+    "email": "mia.alvarez@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-011",
+        "name": "Mia Alvarez",
+        "jobRole": "UX Researcher",
+        "yearsExperience": 6,
+        "education": "MA Human-Computer Interaction",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "skipped": true
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "skipped": true
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "skipped": true
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "skipped": true
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 4
+        }
+      ],
+      "signals": {
+        "commitDays": 9,
+        "missionsCompleted": 14,
+        "missionsFirstTry": 5
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-012",
+    "email": "chen.wei@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-012",
+        "name": "Chen Wei",
+        "jobRole": "Mobile App Developer",
+        "yearsExperience": 7,
+        "education": "BS Computer Engineering",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 18,
+          "title": "Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 27,
+        "missionsCompleted": 30,
+        "missionsFirstTry": 14
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-013",
+    "email": "ravi.patel@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-013",
+        "name": "Ravi Patel",
+        "jobRole": "Software Engineer",
+        "yearsExperience": 15,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 27,
+        "missionsCompleted": 30,
+        "missionsFirstTry": 13
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-014",
+    "email": "bethany.cole@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-014",
+        "name": "Bethany Cole",
+        "jobRole": "HR Manager",
+        "yearsExperience": 10,
+        "education": "BA Human Resources",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "skipped": true
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "skipped": true
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 4
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 20,
+        "missionsFirstTry": 1
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-015",
+    "email": "noah.kim@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-015",
+        "name": "Noah Kim",
+        "jobRole": "Principal Architect",
+        "yearsExperience": 20,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "skipped": true
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "skipped": true
+        },
+        {
+          "day": 21,
+          "title": "LangChain Agents",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 29,
+        "missionsCompleted": 29,
+        "missionsFirstTry": 27
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-016",
+    "email": "isabella.rossi@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-016",
+        "name": "Isabella Rossi",
+        "jobRole": "Software Engineer",
+        "yearsExperience": 5,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": false,
+          "attempts": 4
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": false,
+          "attempts": 5
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": false,
+          "attempts": 4
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "skipped": true
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 19,
+        "missionsCompleted": 21,
+        "missionsFirstTry": 2
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-017",
+    "email": "tyler.brooks@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-017",
+        "name": "Tyler Brooks",
+        "jobRole": "Junior Developer",
+        "yearsExperience": 0,
+        "education": "GED + Coding Bootcamp Certificate",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 3
+        }
+      ],
+      "signals": {
+        "commitDays": 30,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 1
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-018",
+    "email": "diane.foster@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-018",
+        "name": "Diane Foster",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 4,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 10,
+          "title": "Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 31,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 31
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-019",
+    "email": "frank.deluca@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-019",
+        "name": "Frank DeLuca",
+        "jobRole": "Legacy Systems Engineer",
+        "yearsExperience": 25,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 5
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": true,
+          "attempts": 4
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 3
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 26,
+        "missionsCompleted": 29,
+        "missionsFirstTry": 11
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "CAND-020",
+    "email": "priyanka.sharma@example.com",
+    "passwordHash": "a66cc15d4308c542b6f7ea0db9d51af945e811ed367bdad07682458cd9217109",
+    "candidate": {
+      "member": {
+        "id": "CAND-020",
+        "name": "Priyanka Sharma",
+        "jobRole": "Software Engineer",
+        "yearsExperience": 5,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "skipped": true
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": false,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "skipped": true
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 1
+        }
+      ],
+      "signals": {
+        "commitDays": 24,
+        "missionsCompleted": 27,
+        "missionsFirstTry": 19
+      }
+    },
+    "createdAt": "2026-08-09T05:00:37.955Z"
+  },
+  {
+    "id": "user_1786251877155_kbkru",
+    "name": "Jane Doe",
+    "email": "jane.doe.1786251877154@example.com",
+    "passwordHash": "$2a$10$R8Di0du.PXj16qeskN3BF.BHZVRmdU/9o/R9FoNtHw1Adxn9LFjsS",
+    "candidateId": "cand_1786251877155_1st41",
+    "candidate": {
+      "member": {
+        "id": "cand_1786251877155_1st41",
+        "name": "Jane Doe",
+        "jobRole": "AI Researcher",
+        "yearsExperience": 4,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "skipped": true
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "skipped": true
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 20,
+        "missionsCompleted": 18,
+        "missionsFirstTry": 9
+      }
+    },
+    "createdAt": "2026-08-09T05:04:37.254Z",
+    "updatedAt": "2026-08-09T05:04:37.254Z"
+  },
+  {
+    "id": "user_1786252098852_zndhl",
+    "name": "lokesh konna",
+    "email": "lokeshkonna2@gmail.com",
+    "passwordHash": "$2a$10$yhI9AkIaBHIsUhZCmiX1Desz4KpQd1gCpPEEsN8uSC0bpsXfwWS3W",
+    "candidateId": "cand_1786252098852_38mad",
+    "candidate": {
+      "member": {
+        "id": "cand_1786252098852_38mad",
+        "name": "lokesh konna",
+        "jobRole": "Senior AI Software Engineer",
+        "yearsExperience": 3,
+        "education": "MS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": true,
+          "attempts": 2
+        }
+      ],
+      "signals": {
+        "commitDays": 31,
+        "missionsCompleted": 31,
+        "missionsFirstTry": 15
+      }
+    },
+    "createdAt": "2026-08-09T05:08:19.099Z",
+    "updatedAt": "2026-08-09T05:08:19.099Z"
+  },
+  {
+    "id": "user_1786252505465_6nrl3",
+    "name": "Jane Doe",
+    "email": "jane.doe.1786252505464@example.com",
+    "passwordHash": "$2a$10$XcqKjdyYfK3fpE1Z37CZwuGB1WmSg17g8V7YbbBmJ7DkQkbFXkQPm",
+    "candidateId": "cand_1786252505465_r7dj9",
+    "candidate": {
+      "member": {
+        "id": "cand_1786252505465_r7dj9",
+        "name": "Jane Doe",
+        "jobRole": "AI Researcher",
+        "yearsExperience": 4,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "skipped": true
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "skipped": true
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 20,
+        "missionsCompleted": 18,
+        "missionsFirstTry": 9
+      }
+    },
+    "createdAt": "2026-08-09T05:15:05.557Z",
+    "updatedAt": "2026-08-09T05:15:05.557Z"
+  },
+  {
+    "id": "user_1786255821861_ov33e",
+    "name": "Jane Doe",
+    "email": "jane.adaptive.1786255821859@example.com",
+    "passwordHash": "$2a$10$0YL6qFpPyti/liz0ebVyEub0XmLQVi19AoaX38HvizmAE3NqNUjaS",
+    "candidateId": "cand_1786255821861_8ejcc",
+    "candidate": {
+      "member": {
+        "id": "cand_1786255821861_8ejcc",
+        "name": "Jane Doe",
+        "jobRole": "AI Researcher",
+        "yearsExperience": 4,
+        "education": "B.Tech Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "skipped": true
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "skipped": true
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "skipped": true
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 20,
+        "missionsCompleted": 18,
+        "missionsFirstTry": 9
+      }
+    },
+    "createdAt": "2026-08-09T06:10:21.966Z",
+    "updatedAt": "2026-08-09T06:10:21.966Z"
+  },
+  {
+    "id": "user_1786257203600_hz5u5",
+    "name": "Lokesh",
+    "email": "lokesh.conv.1786257203598@example.com",
+    "passwordHash": "$2a$10$t8Dca.kRHzuxR774d0GoLuQh9URNeJSvYF5WdLcJfvcPGOKKh2iQy",
+    "candidateId": "cand_1786257203600_0ac7e",
+    "candidate": {
+      "member": {
+        "id": "cand_1786257203600_0ac7e",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:33:23.713Z",
+    "updatedAt": "2026-08-09T06:33:23.713Z"
+  },
+  {
+    "id": "user_1786257218738_l59e7",
+    "name": "Lokesh",
+    "email": "lokesh.conv.1786257218735@example.com",
+    "passwordHash": "$2a$10$lgSySLZZRDbEUdccztNhUO/MLKEti4E27OCxqy61cUdqEWytLTg92",
+    "candidateId": "cand_1786257218738_c9o95",
+    "candidate": {
+      "member": {
+        "id": "cand_1786257218738_c9o95",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:33:38.832Z",
+    "updatedAt": "2026-08-09T06:33:38.832Z"
+  },
+  {
+    "id": "user_1786257235607_sg5iq",
+    "name": "Lokesh",
+    "email": "lokesh.conv.1786257235604@example.com",
+    "passwordHash": "$2a$10$W/ahQ5/8zXTKsYxzmxYBA.BnBDCqpvSFxlSrIOYX0c4WVNGJAF62S",
+    "candidateId": "cand_1786257235607_a44pj",
+    "candidate": {
+      "member": {
+        "id": "cand_1786257235607_a44pj",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:33:55.715Z",
+    "updatedAt": "2026-08-09T06:33:55.715Z"
+  },
+  {
+    "id": "user_1786257652442_62eed",
+    "name": "Lokesh Konna",
+    "email": "lokesh.konna.1786257652439@example.com",
+    "passwordHash": "$2a$10$eMS03HDuSfpRvdNxcH6o0upbSiLCwnN6S4.bnDd1ls1Zl5nYsxIx2",
+    "candidateId": "cand_1786257652442_6swd2",
+    "candidate": {
+      "member": {
+        "id": "cand_1786257652442_6swd2",
+        "name": "Lokesh Konna",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:40:52.556Z",
+    "updatedAt": "2026-08-09T06:40:52.556Z"
+  },
+  {
+    "id": "user_1786258237995_qdtgx",
+    "name": "Lokesh",
+    "email": "lokesh.adaptive.1786258237992@example.com",
+    "passwordHash": "$2a$10$4Koy6q2izz3HKGUOD9d4CuDAc7/v0ZefFQ.0XbW.0/AMIhnh3LlC2",
+    "candidateId": "cand_1786258237995_t25vh",
+    "candidate": {
+      "member": {
+        "id": "cand_1786258237995_t25vh",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:50:38.110Z",
+    "updatedAt": "2026-08-09T06:50:38.110Z"
+  },
+  {
+    "id": "user_1786258414321_bhc3x",
+    "name": "Lokesh",
+    "email": "lokesh.adaptive.1786258414318@example.com",
+    "passwordHash": "$2a$10$AyX1gV5rUZ93MSTbo02hSu2SZqS.OEEN9oIt.ykdSQtxpSpTkhSK2",
+    "candidateId": "cand_1786258414321_lkh8d",
+    "candidate": {
+      "member": {
+        "id": "cand_1786258414321_lkh8d",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T06:53:34.429Z",
+    "updatedAt": "2026-08-09T06:53:34.429Z"
+  },
+  {
+    "id": "user_1786259354083_9468r",
+    "name": "Lokesh",
+    "email": "lokesh.progression.1786259354080@example.com",
+    "passwordHash": "$2a$10$iVE92OifHiIi7/PMfzbwFeUmPah1unmAya.7Oja7RkCqEn8eqIzNe",
+    "candidateId": "cand_1786259354083_r219k",
+    "candidate": {
+      "member": {
+        "id": "cand_1786259354083_r219k",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T07:09:14.181Z",
+    "updatedAt": "2026-08-09T07:09:14.181Z"
+  },
+  {
+    "id": "user_1786259419393_5euyh",
+    "name": "Lokesh",
+    "email": "lokesh.progression.1786259419392@example.com",
+    "passwordHash": "$2a$10$neO17t8k.rl6kE9FfYfThOFcpkLJKuYWlrA5Z.oJgXl6ItsOlgyV2",
+    "candidateId": "cand_1786259419393_o4upu",
+    "candidate": {
+      "member": {
+        "id": "cand_1786259419393_o4upu",
+        "name": "Lokesh",
+        "jobRole": "AI Engineer",
+        "yearsExperience": 3,
+        "education": "BS Computer Science",
+        "status": "COMPLETED"
+      },
+      "missions": [
+        {
+          "day": 1,
+          "title": "VS Code & Python Environment Setup",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 2,
+          "title": "Local LLM & AI Coding Assistant Setup",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 3,
+          "title": "First AI Project, React Frontend & GitHub",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 4,
+          "title": "Reading & Processing Structured Data",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 5,
+          "title": "Reading & Processing Unstructured Data",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 6,
+          "title": "Building the Knowledge Base",
+          "passed": false
+        },
+        {
+          "day": 7,
+          "title": "Embeddings Explained",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 8,
+          "title": "Vector Databases Overview",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 9,
+          "title": "Building & Populating the Vector Database",
+          "passed": false
+        },
+        {
+          "day": 10,
+          "title": "The Retrieval & Matching Engine",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 11,
+          "title": "RAG End-to-End & LLM API Basics",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 12,
+          "title": "Prompt Engineering Fundamentals",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 13,
+          "title": "Advanced Prompting: Function Calling & Structured Outputs",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 14,
+          "title": "Fine-Tuning: Concepts & When to Use It",
+          "passed": false
+        },
+        {
+          "day": 15,
+          "title": "Fine-Tuning: Hands-On with LoRA & QLoRA",
+          "passed": false
+        },
+        {
+          "day": 16,
+          "title": "Chatbot Backend & API Integration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 17,
+          "title": "Chatbot Frontend Development",
+          "passed": false
+        },
+        {
+          "day": 18,
+          "title": "Full-Stack Integration & Streaming Responses",
+          "passed": false
+        },
+        {
+          "day": 19,
+          "title": "Response Formatting & Rich Outputs",
+          "passed": false
+        },
+        {
+          "day": 20,
+          "title": "Conversation Memory & Context Management",
+          "passed": false
+        },
+        {
+          "day": 21,
+          "title": "Agentic Frameworks: LangChain Agents & Tool Use",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 22,
+          "title": "Multi-Agent Orchestration",
+          "passed": true,
+          "attempts": 1
+        },
+        {
+          "day": 23,
+          "title": "Model Context Protocol (MCP)",
+          "passed": true,
+          "attempts": 2
+        },
+        {
+          "day": 24,
+          "title": "Agentic Chatbot Integration",
+          "passed": false
+        },
+        {
+          "day": 25,
+          "title": "Chatbot Evaluation & Testing",
+          "passed": false
+        },
+        {
+          "day": 26,
+          "title": "Performance Optimization & Cost Management",
+          "passed": false
+        },
+        {
+          "day": 27,
+          "title": "Security, Privacy & Guardrails",
+          "passed": false
+        },
+        {
+          "day": 28,
+          "title": "Docker & Kubernetes Deployment",
+          "passed": false
+        },
+        {
+          "day": 29,
+          "title": "Monitoring, Logging & Observability",
+          "passed": false
+        },
+        {
+          "day": 30,
+          "title": "Production Readiness & Final Testing",
+          "passed": false
+        },
+        {
+          "day": 31,
+          "title": "Capstone Project & Final Demo",
+          "passed": false
+        }
+      ],
+      "signals": {
+        "commitDays": 17,
+        "missionsCompleted": 15,
+        "missionsFirstTry": 7
+      }
+    },
+    "createdAt": "2026-08-09T07:10:19.489Z",
+    "updatedAt": "2026-08-09T07:10:19.489Z"
+  }
+]

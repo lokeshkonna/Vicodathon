@@ -1,0 +1,31 @@
+Generate the next adaptive technical interview question.
+
+Candidate Profile:
+- Name: {{candidateName}}
+- Job Role: {{candidateRole}}
+- Completed Topics: {{completedTopics}}
+- Skipped Topics: {{skippedTopics}}
+- Priority Evaluation Topics: {{priorityTopics}}
+
+Interview Context:
+- Questions Asked So Far: {{questionCount}}
+- Current Topic: {{currentTopic}}
+- Topic Learning Objectives: {{learningObjectives}}
+- Topic Tools: {{tools}}
+- Current Difficulty Level: Level {{difficultyLevel}} (1=Conceptual, 2=Application, 3=System Design, 4=Troubleshooting, 5=Trade-offs)
+- Previously Asked Questions: {{askedQuestionsHistory}}
+- Latest Candidate Answer: {{latestAnswer}}
+- Recent Answer Evaluation: {{recentEvaluation}}
+
+Instructions:
+1. Generate a clear, engaging, realistic technical interview question.
+2. If latest answer was strong, escalate difficulty or ask about trade-offs/edge cases.
+3. If latest answer was weak or incomplete, ask a clarifying or probing question on missing concepts.
+4. Keep the question single-focused, realistic for a lead AI engineer interview, and grounded in the topic tools/objectives.
+5. Return ONLY a JSON object:
+{
+  "prefix": "Brief 1-sentence conversational acknowledgment of previous answer (if applicable)",
+  "question": "The exact technical question to ask",
+  "difficulty": 1-5,
+  "topic": "{{currentTopic}}"
+}

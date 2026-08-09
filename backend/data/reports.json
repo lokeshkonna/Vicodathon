@@ -1,0 +1,763 @@
+{
+  "session-jane-1786251877322": {
+    "summary": "Candidate Jane Doe completed a rigorous 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Demonstrates solid baseline technical understanding (Overall Score: 84/100) with key strengths in Directly addressed the question, but would benefit from further focus on production edge cases and deployment.",
+    "overallScore": 84,
+    "technicalKnowledge": 84,
+    "problemSolving": 85,
+    "practicalUnderstanding": 28,
+    "communication": 71,
+    "technicalDepth": 56,
+    "confidenceClarity": 77,
+    "strengths": [
+      "Directly addressed the question",
+      "Demonstrated practical architecture awareness"
+    ],
+    "gaps": [
+      "Solid answer overall"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "Walk me through the standard end-to-end architecture of a Retrieval-Augmented Generation (RAG) system from query ingestion to LLM response.",
+        "candidateAnswer": "Vector embeddings project textual semantical representation into a continuous metric space using dense neural network encoders.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "How do HNSW vector indexes work compared to Flat indexing in databases like Chroma or Pinecone, and what are the latency vs accuracy trade-offs?",
+        "candidateAnswer": "I build RAG pipelines with document chunking, hybrid vector search in Chroma, and cross-encoder reranking.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "If user queries yield low semantic retrieval recall despite high cosine similarity scores, how would you re-architect the chunking strategy or embedding model?",
+        "candidateAnswer": "To handle retrieval noise, I apply Cohere reranking, score thresholds, and metadata filtering.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "If user queries yield low semantic retrieval recall despite high cosine similarity scores, how would you re-architect the chunking strategy or embedding model?",
+        "candidateAnswer": "Few-shot prompting and system JSON schemas enforce output formatting from LLM completion models.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "In a production RAG system, how do you implement hybrid search combining BM25 and vector embeddings, and how do you evaluate retrieval precision using Ragas or TruLens?",
+        "candidateAnswer": "Model Context Protocol standardizes tool execution schemas across client-server LLM boundaries.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "In a production RAG system, how do you implement hybrid search combining BM25 and vector embeddings, and how do you evaluate retrieval precision using Ragas or TruLens?",
+        "candidateAnswer": "Multi-agent orchestration coordinates execution graphs, shared state, and fallback tool selection.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "When should an enterprise choose LoRA/QLoRA fine-tuning over RAG with systemic prompt engineering? What are the cost and maintenance trade-offs?",
+        "candidateAnswer": "For Kubernetes deployment, I use FastAPI containerization, rate-limiting, and prompt injection guardrails.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "When should an enterprise choose LoRA/QLoRA fine-tuning over RAG with systemic prompt engineering? What are the cost and maintenance trade-offs?",
+        "candidateAnswer": "I evaluate retrieval quality using Ragas precision metrics and groundness checks.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      }
+    ]
+  },
+  "session-jane-1786252505623": {
+    "summary": "Candidate Jane Doe completed a rigorous 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Demonstrates baseline technical understanding (Overall Score: 84/100) with key strengths in Directly addressed the question, but would benefit from further focus on production edge cases and deployment.",
+    "overallScore": 84,
+    "technicalKnowledge": 84,
+    "problemSolving": 85,
+    "practicalUnderstanding": 28,
+    "communication": 71,
+    "technicalDepth": 56,
+    "confidenceClarity": 77,
+    "strengths": [
+      "Directly addressed the question",
+      "Demonstrated practical architecture awareness"
+    ],
+    "gaps": [
+      "Solid answer overall"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "Let's break down The Retrieval & Matching Engine: What are the core components you would configure when building a system for The Retrieval & Matching Engine?",
+        "candidateAnswer": "Vector embeddings project textual semantical representation into a continuous metric space using dense neural network encoders.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "When retrieval returns documents that are semantically similar but do not actually contain the answer, what guardrails or re-ranking steps do you implement?",
+        "candidateAnswer": "I build RAG pipelines with document chunking, hybrid vector search in Chroma, and cross-encoder reranking.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "How do you choose between dense semantic embeddings and sparse keyword representations when queries contain medical or legal acronyms?",
+        "candidateAnswer": "To handle retrieval noise, I apply Cohere reranking, score thresholds, and metadata filtering.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "How do you choose between dense semantic embeddings and sparse keyword representations when queries contain medical or legal acronyms?",
+        "candidateAnswer": "Few-shot prompting and system JSON schemas enforce output formatting from LLM completion models.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "When retrieval returns documents that are semantically similar but do not actually contain the answer, what guardrails or re-ranking steps do you implement?",
+        "candidateAnswer": "Model Context Protocol standardizes tool execution schemas across client-server LLM boundaries.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "When retrieval returns documents that are semantically similar but do not actually contain the answer, what guardrails or re-ranking steps do you implement?",
+        "candidateAnswer": "Multi-agent orchestration coordinates execution graphs, shared state, and fallback tool selection.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "What engineering trade-offs govern your choice between LoRA/QLoRA parameter-efficient fine-tuning vs RAG with structured system prompts?",
+        "candidateAnswer": "For Kubernetes deployment, I use FastAPI containerization, rate-limiting, and prompt injection guardrails.",
+        "score": 90,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "What engineering trade-offs govern your choice between LoRA/QLoRA parameter-efficient fine-tuning vs RAG with structured system prompts?",
+        "candidateAnswer": "I evaluate retrieval quality using Ragas precision metrics and groundness checks.",
+        "score": 80,
+        "feedback": "Directly addressed the question",
+        "strengths": [
+          "Directly addressed the question",
+          "Demonstrated practical architecture awareness"
+        ],
+        "improvements": [
+          "Solid answer overall"
+        ]
+      }
+    ]
+  },
+  "session-adaptive-1786255821972": {
+    "summary": "Candidate Jane Doe completed a 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Overall Score: 73/100 with key strengths in Understands standard RAG pipeline (retrieval to LLM).",
+    "overallScore": 73,
+    "technicalKnowledge": 73,
+    "problemSolving": 67,
+    "practicalUnderstanding": 59,
+    "communication": 64,
+    "technicalDepth": 66,
+    "confidenceClarity": 65,
+    "strengths": [
+      "Understands standard RAG pipeline (retrieval to LLM)",
+      "Recognized that top-k controls document retrieval volume",
+      "Identified reranking as the solution for retrieval precision",
+      "Demonstrated deep architectural reasoning and tool familiarity"
+    ],
+    "gaps": [
+      "Increasing top-k introduces noisy context and LLM hallucinations",
+      "Lacks basic conceptual understanding or gave non-technical answer",
+      "chunking",
+      "reranking"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "In simple terms, what core problem does The Retrieval & Matching Engine solve in modern enterprise AI systems?",
+        "candidateAnswer": "RAG retrieves relevant documents and gives them to the LLM.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "Suppose your RAG system retrieves several documents that are semantically similar to the user query but don't actually contain the answer. What architectural changes would you make to improve retrieval quality?",
+        "candidateAnswer": "I would increase top-k to retrieve more documents.",
+        "score": 65,
+        "feedback": "Recognized that top-k controls document retrieval volume",
+        "strengths": [
+          "Recognized that top-k controls document retrieval volume"
+        ],
+        "improvements": [
+          "Increasing top-k introduces noisy context and LLM hallucinations"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "While increasing top-k fetches more chunks, it can introduce noisy irrelevant context and exceed the model's context window. What changes (such as BM25 hybrid search or Cross-Encoder reranking) would you implement to improve retrieval precision instead of just fetching more chunks?",
+        "candidateAnswer": "I would use reranking to prioritize relevant documents.",
+        "score": 85,
+        "feedback": "Identified reranking as the solution for retrieval precision",
+        "strengths": [
+          "Identified reranking as the solution for retrieval precision"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "Cross-Encoder rerankers are significantly slower than Bi-Encoder vector searches. What trade-offs would you consider between reranker latency and retrieval accuracy in a real-time production RAG application?",
+        "candidateAnswer": "To minimize reranking latency, I use a two-stage hybrid pipeline combining BM25 keyword matching with dense HNSW vector retrieval, followed by a light Cross-Encoder model with score thresholding.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "Cross-Encoder rerankers are significantly slower than Bi-Encoder vector searches. What trade-offs would you consider between reranker latency and retrieval accuracy in a real-time production RAG application?",
+        "candidateAnswer": "I don't know.",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "At a high level, why does a Retrieval-Augmented Generation (RAG) system fetch external reference documents before sending a prompt to the LLM?",
+        "candidateAnswer": "Tool execution protocol helps standardized calling.",
+        "score": 66,
+        "feedback": "Addressed prompt with relevant vocabulary",
+        "strengths": [
+          "Addressed prompt with relevant vocabulary"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In your work on Prompt Engineering Fundamentals, what specific tools and evaluation metrics did you use to validate that your engineering implementation met accuracy targets?",
+        "candidateAnswer": "Docker containers enforce reproducible dependencies.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In a production Kubernetes deployment of Prompt Engineering Fundamentals, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "Ragas framework evaluates answer correctness and faithfulness.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      }
+    ]
+  },
+  "session-1786255955996": {
+    "summary": "Candidate lokesh konna completed a 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Overall Score: 52/100 with key strengths in Addressed prompt with relevant vocabulary.",
+    "overallScore": 52,
+    "technicalKnowledge": 52,
+    "problemSolving": 44,
+    "practicalUnderstanding": 44,
+    "communication": 57,
+    "technicalDepth": 48,
+    "confidenceClarity": 52,
+    "strengths": [
+      "Addressed prompt with relevant vocabulary",
+      "Demonstrated deep architectural reasoning and tool familiarity",
+      "Responded to interviewer prompt"
+    ],
+    "gaps": [
+      "Lacks basic conceptual understanding or gave non-technical answer",
+      "Edge-case failure modes",
+      "System trade-offs",
+      "latency vs accuracy trade-offs"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "In simple terms, what core problem does The Retrieval & Matching Engine solve in modern enterprise AI systems?",
+        "candidateAnswer": "It bridges the critical gap between what a Large Language Model (LLM) knows (its frozen training data) and what the enterprise actually knows (its private, constantly changing data)",
+        "score": 85,
+        "feedback": "Addressed prompt with relevant vocabulary",
+        "strengths": [
+          "Addressed prompt with relevant vocabulary"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "Suppose your RAG system retrieves several documents that are semantically similar to the user query but don't actually contain the answer. What architectural changes would you make to improve retrieval quality?",
+        "candidateAnswer": "Add a Re-Ranker (The \"Second Opinion\"): Your current system picks the top 5 documents based on a fast, rough guess (vector similarity). Often, these guesses are wrong.\nThe Fix: Retrieve 50 documents initially, then use a smarter, slower model (a Cross-Encoder) to read the query and all 50 documents together.  It will correctly realize that a document mentioning \"Apple the fruit\" is irrelevant to a query about \"Apple stock,\" even if they look similar to the first model. It then picks the true top 5.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "Cross-Encoder rerankers are significantly slower than Bi-Encoder vector searches. What trade-offs would you consider between reranker latency and retrieval accuracy in a real-time production RAG application?",
+        "candidateAnswer": "i dont know",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "Suppose you want a search engine to recognize that 'doctor' and 'physician' mean similar things. Why might representing text as numerical vector embeddings help achieve that compared to basic keyword search?",
+        "candidateAnswer": "Training on Context: The embedding model reads billions of sentences and learns that \"doctor\" and \"physician\" often appear in the exact same neighborhoods (e.g., near words like \"hospital,\" \"patient,\" \"nurse,\" and \"prescription\"). \nMapping to Coordinates: It assigns each word a list of numbers (a vector) representing its position in a multi-dimensional map. Because they share similar contexts, \"doctor\" and \"physician\" end up with nearly identical coordinates, placing them physically close together on this map. \nMath Instead of Matching: When you search, the engine doesn't look for the exact string \"doctor.\" Instead, it calculates the mathematical distance between your query and the documents.  Since the \"doctor\" vector and \"physician\" vector are neighbors, the math tells the engine they are a match, even though they share no letters.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "When choosing between dense vector search, sparse BM25, and hybrid retrieval for a 10M document knowledge base, what indexing and latency trade-offs would govern your architectural decisions?",
+        "candidateAnswer": "i dont know , ask any oher question related to c programming",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "At a high level, why does a Retrieval-Augmented Generation (RAG) system fetch external reference documents before sending a prompt to the LLM?",
+        "candidateAnswer": "ok",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In simple terms, what core problem does Prompt Engineering Fundamentals solve in modern enterprise AI systems?",
+        "candidateAnswer": "dobbey",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In simple terms, what core problem does Prompt Engineering Fundamentals solve in modern enterprise AI systems?",
+        "candidateAnswer": "dengey",
+        "score": 30,
+        "feedback": "Responded to interviewer prompt",
+        "strengths": [
+          "Responded to interviewer prompt"
+        ],
+        "improvements": [
+          "Lacks basic conceptual understanding or gave non-technical answer"
+        ]
+      }
+    ]
+  },
+  "session-1786257775977": {
+    "summary": "Candidate lokesh konna completed a 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Overall Score: 81/100 with key strengths in Understands standard RAG pipeline (retrieval to LLM).",
+    "overallScore": 81,
+    "technicalKnowledge": 81,
+    "problemSolving": 73,
+    "practicalUnderstanding": 65,
+    "communication": 85,
+    "technicalDepth": 73,
+    "confidenceClarity": 80,
+    "strengths": [
+      "Understands standard RAG pipeline (retrieval to LLM)",
+      "Demonstrated deep architectural reasoning and tool familiarity"
+    ],
+    "gaps": [
+      "chunking",
+      "reranking",
+      "retrieval precision",
+      "latency vs accuracy trade-offs"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "In your own words, what problem does Retrieval-Augmented Generation (RAG) solve in modern AI systems?",
+        "candidateAnswer": "RAG solves this by turning the AI from a \"closed-book\" exam taker (who must guess from memory) into an \"open-book\" exam taker (who can look up the answer before speaking).",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "How does a RAG system determine which documents are relevant to the user's query?",
+        "candidateAnswer": "A RAG system determines document relevance through a multi-stage filtering process that evolves from \"rough guessing\" to \"precise scoring.\" It does not rely on a single calculation but rather a pipeline designed to balance speed with accuracy.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "In a production Kubernetes deployment of Embeddings Explained, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "In a production Kubernetes deployment of Embeddings Explained, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "In a production Kubernetes deployment of Vector Databases Overview, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "In a production Kubernetes deployment of Vector Databases Overview, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 75,
+        "feedback": "Understands standard RAG pipeline (retrieval to LLM)",
+        "strengths": [
+          "Understands standard RAG pipeline (retrieval to LLM)"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In a production Kubernetes deployment of Prompt Engineering Fundamentals, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "In a production Kubernetes deployment of Prompt Engineering Fundamentals, how do you handle rate-limiting, streaming response buffering, and security guardrails for prompt injection?",
+        "candidateAnswer": "In a production Kubernetes deployment for an embedding or RAG system, you must architect three specific layers to handle scale and security: an AI Gateway for rate limiting, a Streaming-Aware Ingress for buffering, and a Dual-Stage Guardrail system for injection defense.",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      }
+    ]
+  },
+  "session-1786258474103": {
+    "summary": "Candidate lokesh konna completed a 8-question adaptive interview across 5 core curriculum topics (The Retrieval & Matching Engine, Embeddings Explained, Vector Databases Overview, Prompt Engineering Fundamentals, Multi-Agent Orchestration). Overall Score: 80/100 with key strengths in Understands external retrieval concept.",
+    "overallScore": 80,
+    "technicalKnowledge": 80,
+    "problemSolving": 75,
+    "practicalUnderstanding": 64,
+    "communication": 85,
+    "technicalDepth": 72,
+    "confidenceClarity": 81,
+    "strengths": [
+      "Understands external retrieval concept",
+      "Understands vector representation of semantic meaning",
+      "Recognized top-k retrieval volume",
+      "Demonstrated deep architectural reasoning and tool familiarity"
+    ],
+    "gaps": [
+      "Increasing top-k introduces noisy context",
+      "embeddings",
+      "vector similarity",
+      "reranking"
+    ],
+    "next": [
+      "1. Review Model Context Protocol (MCP) tool lifecycle and agent memory architectures (Day 23).",
+      "2. Practice designing production hybrid retrieval RAG pipelines with BM25 + vector re-ranking (Days 10-11).",
+      "3. Study RAG evaluation frameworks (Ragas / TruLens) and production observability metrics (Day 29).",
+      "4. Implement end-to-end containerized deployment with Docker, Kubernetes & security guardrails (Days 27-28)."
+    ],
+    "questionEvaluations": [
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "In your own words, what problem does Retrieval-Augmented Generation (RAG) solve in modern AI systems?",
+        "candidateAnswer": "RAG solves this by turning the AI from a \"closed-book\" exam taker (who must guess from memory) into an \"open-book\" exam taker (who can look up the answer before speaking)",
+        "score": 78,
+        "feedback": "Understands external retrieval concept",
+        "strengths": [
+          "Understands external retrieval concept"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "The Retrieval & Matching Engine",
+        "question": "What mechanism allows the RAG system to find and look up the right information from its external knowledge source?",
+        "candidateAnswer": "Action: When you ingest documents, an Embedding Model converts every chunk of text into a Vector Embedding (a long list of numbers). \nResult: This creates a \"map\" where concepts with similar meanings (like \"doctor\" and \"physician\") are positioned physically close to each other, even if they use different words",
+        "score": 84,
+        "feedback": "Understands vector representation of semantic meaning",
+        "strengths": [
+          "Understands vector representation of semantic meaning"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "What trade-offs would you consider when choosing the number of documents (top-k) to retrieve for a query?",
+        "candidateAnswer": "Low top-k (e.g., 3–5):\nPros: Low latency, lower cost, and less \"noise\" for the LLM to process.\nCons: High risk of missing the answer entirely if the correct document isn't in the very top results.  This leads to hallucinations.\nHigh top-k (e.g., 20–50):\nPros: Maximizes Recall. You are almost certain the answer is somewhere in the list.\nCons: Introduces significant noise.  Irrelevant documents dilute the LLM's attention, often causing it to miss the correct info buried in the middle (\"Lost in the Middle\" phenomenon) or hallucinate by conflating conflicting sources",
+        "score": 68,
+        "feedback": "Recognized top-k retrieval volume",
+        "strengths": [
+          "Recognized top-k retrieval volume"
+        ],
+        "improvements": [
+          "Increasing top-k introduces noisy context"
+        ]
+      },
+      {
+        "topic": "Embeddings Explained",
+        "question": "What problem could occur if semantic similarity alone retrieves documents that are related to the topic but don't actually answer the user query?",
+        "candidateAnswer": "f semantic similarity alone retrieves documents that are topically related but do not contain the answer, the system suffers from \"Context Poisoning\" (or the \"Distractor Problem\").\nThis creates three specific failure modes:\n\n1. The \"Lost in the Middle\" Phenomenon\n2. Confident Hallucination (The \"Plausible Lie\")\n3. Context Window Dilution",
+        "score": 84,
+        "feedback": "Understands vector representation of semantic meaning",
+        "strengths": [
+          "Understands vector representation of semantic meaning"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "How would you evaluate whether your document retriever is actually returning useful documents, independently from the LLM's final generated answer?",
+        "candidateAnswer": "To evaluate your document retriever independently from the LLM, you must treat retrieval as a pure ranking problem and measure it against a Ground Truth dataset (a list of queries mapped to the specific documents that actually contain the answer). \n\nYou do not look at the generated answer. Instead, you run your queries, capture the retrieved documents, and calculate these four core metrics:",
+        "score": 78,
+        "feedback": "Understands external retrieval concept",
+        "strengths": [
+          "Understands external retrieval concept"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Vector Databases Overview",
+        "question": "How would you evaluate whether your document retriever is actually returning useful documents, independently from the LLM's final generated answer?",
+        "candidateAnswer": "o evaluate your document retriever independently from the LLM, you must treat it as a pure search ranking problem and measure it against a Golden Dataset (a curated list of queries mapped to the specific documents that actually contain the answer)\n\n1. Recall@k (Did we find it?)\n2. Precision@k (Is it clean?)\n3. MRR (Mean Reciprocal Rank) (How fast did we find it?)\n4. nDCG@k (Normalized Discounted Cumulative Gain)\n\n\nHow to Implement This Evaluation\nCreate a \"Golden Dataset\": Manually curate 50–100 representative queries and tag them with the exact document IDs that contain the correct answer. \nRun Retrieval Only: Execute these queries against your vector database without invoking the LLM generator.\nCalculate Scores: Compare the retrieved document IDs against your Golden Dataset IDs using the metrics above. \nIsolate Failures:\nLow Recall? Your embeddings or chunking are broken (the right info isn't being found).\nLow Precision? Your query processing or similarity threshold is too loose (too much junk is coming back).\nLow MRR? Your ranking algorithm needs tuning (the right info is found but buried).",
+        "score": 92,
+        "feedback": "Demonstrated deep architectural reasoning and tool familiarity",
+        "strengths": [
+          "Demonstrated deep architectural reasoning and tool familiarity"
+        ],
+        "improvements": []
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "What trade-offs would you consider when choosing the number of documents (top-k) to retrieve for a query?",
+        "candidateAnswer": "Choosing the top-k (number of documents to retrieve) is a critical balancing act between Recall (finding the answer) and Noise (distracting the AI).\n\nHere are the core trade-offs to consider:\n1. Recall vs. Noise (The \"Distractor\" Problem)\n2. Latency & Cost Impact\n3. The \"Sweet Spot\" Strategy: Retrieve More, Rank Better",
+        "score": 68,
+        "feedback": "Recognized top-k retrieval volume",
+        "strengths": [
+          "Recognized top-k retrieval volume"
+        ],
+        "improvements": [
+          "Increasing top-k introduces noisy context"
+        ]
+      },
+      {
+        "topic": "Prompt Engineering Fundamentals",
+        "question": "What problem could occur if semantic similarity alone retrieves documents that are related to the topic but don't actually answer the user query?",
+        "candidateAnswer": "f semantic similarity retrieves documents that are topically related but do not contain the answer, the system suffers from \"Context Poisoning\" (or the \"Distractor Problem\"). \n\nThis creates three specific failure modes:\n. The \"Lost in the Middle\" Phenomenon\n2. Confident Hallucination (The \"Plausible Lie\")\n3. Context Window Dilution",
+        "score": 84,
+        "feedback": "Understands vector representation of semantic meaning",
+        "strengths": [
+          "Understands vector representation of semantic meaning"
+        ],
+        "improvements": []
+      }
+    ]
+  }
+}

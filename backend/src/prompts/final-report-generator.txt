@@ -1,0 +1,45 @@
+Synthesize full interview history and produce structured final candidate assessment report.
+
+Candidate Info:
+- Name: {{candidateName}}
+- Role: {{candidateRole}}
+
+Full Interview History & Evaluations:
+{{interviewHistoryJson}}
+
+Tasks:
+1. Compute overall scores across metrics (Overall Score, Technical Knowledge, Problem Solving, Practical Understanding, Communication, Technical Depth, Confidence/Clarity).
+2. Highlight key strengths demonstrated during the interview.
+3. Identify technical knowledge gaps & areas needing improvement.
+4. Formulate actionable learning recommendations tied to specific cohort curriculum modules/days.
+5. Provide a executive summary string.
+
+Return JSON ONLY:
+{
+  "summary": "Detailed executive summary string of performance and readiness",
+  "overallScore": 0-100,
+  "technicalKnowledge": 0-100,
+  "problemSolving": 0-100,
+  "practicalUnderstanding": 0-100,
+  "communication": 0-100,
+  "technicalDepth": 0-100,
+  "confidenceClarity": 0-100,
+  "strengths": ["Strength 1", "Strength 2", "Strength 3"],
+  "gaps": ["Gap 1", "Gap 2", "Gap 3"],
+  "next": [
+    "1. Review Day X (Topic Name) - Specific recommendation",
+    "2. Practice Y",
+    "3. Build Z"
+  ],
+  "questionEvaluations": [
+    {
+      "topic": "Topic",
+      "question": "Question",
+      "candidateAnswer": "Answer snippet",
+      "score": 85,
+      "feedback": "Evaluation summary",
+      "strengths": ["..."],
+      "improvements": ["..."]
+    }
+  ]
+}
